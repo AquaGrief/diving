@@ -1,0 +1,139 @@
+*{
+    margin: 0 auto;
+    list-style: none;
+    text-decoration: none;
+}
+
+a{
+    color: white;
+}
+
+.nav{
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    flex-direction: row;
+    background: #0C70AC;
+    padding: 30px 0;
+}
+
+.first{
+    background-color: #0C70AC;
+    border: 1px solid white;
+}
+
+.first-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.first-content h1{
+    font-family: Quicksand;
+font-weight: 700;
+font-style: Bold;
+font-size: 64px;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: capitalize;
+color: white;
+}
+
+.first-content p{
+font-weight: 700;
+font-style: Bold;
+font-size: 32px;
+line-height: 100%;
+letter-spacing: 0%;
+color: rgb(172, 172, 172);
+width: 663px;
+height: 80px;
+top: 500px;
+border-width: 1px;
+}
+
+.second-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 0 auto;
+    padding: 20px;
+    padding-left: 160px;
+}
+
+.second-content ul {
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    margin: 0;
+    gap: 20px;
+}
+
+.second-content li {
+    text-align: center;
+}
+
+.second-content li img {
+    width: 100%;
+}
+
+.second-title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+
+.third-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #E6E6E6;
+    padding: 100px;
+}
+
+.third-content p{
+    width: 440px;
+    height: 75px;
+    color: rgb(0, 0, 0);
+}
+
+.third-content div{
+    border-radius: 20px;
+    background-color: white;
+}
+
+.fourth{
+    background-color: #001C2D;
+}
+
+.fourth img{
+    width: 150px;
+    height: 150px;
+}
+
+.fourth h2,p{
+    color: white;
+}
+
+.fourth-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.gallery{
+    gap: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+
+.gallery-box{
+    display: flex;
+    max-width: 500px;
+    flex-wrap: wrap;
+}
